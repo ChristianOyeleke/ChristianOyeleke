@@ -1,4 +1,4 @@
-include only supabase and cloudflare under tools onlyyyadd supabase,cloudflare ##### 👋 Hi, I'm Oyeleke Christian
+##### 👋 Hi, I'm Oyeleke Christian
 
 ##### . 👀 Passionate about software development, building scalable applications, and solving real-world problems through technology.
 
